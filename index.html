@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oscar Gutiérrez Rojas | Redes, Soporte TI y Ciberseguridad</title>
+<meta name="description" content="Portafolio de Oscar Gutiérrez Rojas, estudiante de Ingeniería de Sistemas e Informática (UTP) con 1 año y 6 meses de experiencia en redes FTTH, soporte TI y ciberseguridad. Disponible para prácticas o puesto junior.">
+<meta name="author" content="Oscar Antonio Gutiérrez Rojas">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Oscar Gutiérrez Rojas | Redes, Soporte TI y Ciberseguridad">
+<meta property="og:description" content="Ingeniería de Sistemas (UTP) · Redes FTTH, Soporte TI, NOC y Ciberseguridad · Fortinet FCF e ISO/IEC 27001 Foundation · Disponible para prácticas o puesto junior.">
+<meta property="og:image" content="https://oscar20024.github.io/og-image.png">
+<meta property="og:url" content="https://oscar20024.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0f172a">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0f172a; --text:#1e293b; --muted:#475569; --dim:#64748b;
+  --bg:#f3f6fb; --card:#fff; --line:#e2e8f0;
+  --blue:#2563eb; --sky:#0284c7; --green:#059669; --indigo:#4f46e5; --amber:#d97706; --rose:#db2777;
+  --radius:16px; --max:1180px;
+  --shadow:0 1px 2px rgba(15,23,42,.05),0 8px 24px -12px rgba(15,23,42,.12);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+svg{display:block}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:6px}
+
+/* HERO */
+.hero{background:radial-gradient(900px 420px at 85% 120%,rgba(79,70,229,.45),transparent 60%),radial-gradient(700px 380px at 5% -20%,rgba(14,165,233,.25),transparent 60%),linear-gradient(160deg,#0b1222 0%,#111a33 55%,#1e1b4b 100%);color:#e2e8f0;text-align:center;padding:84px 0 72px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(148,163,184,.06) 1px,transparent 1px) 0 0/44px 44px,linear-gradient(90deg,rgba(148,163,184,.06) 1px,transparent 1px) 0 0/44px 44px;mask-image:radial-gradient(ellipse at center,#000 30%,transparent 75%);-webkit-mask-image:radial-gradient(ellipse at center,#000 30%,transparent 75%);pointer-events:none}
+.hero .wrap{position:relative;z-index:1}
+.avail{display:inline-flex;align-items:center;gap:9px;font-size:13px;font-weight:600;color:#6ee7b7;background:rgba(16,185,129,.12);border:1px solid rgba(110,231,183,.3);padding:6px 14px;border-radius:999px;margin-bottom:22px}
+.avail i{width:8px;height:8px;border-radius:50%;background:#34d399;animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(52,211,153,.6)}70%{box-shadow:0 0 0 9px rgba(52,211,153,0)}100%{box-shadow:0 0 0 0 rgba(52,211,153,0)}}
+.hero h1{font-size:clamp(38px,6vw,62px);font-weight:800;letter-spacing:-.03em;line-height:1.05;background:linear-gradient(90deg,#60a5fa,#38bdf8 45%,#818cf8);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .headline{font-size:clamp(17px,2.1vw,22px);color:#f1f5f9;margin:16px 0 14px;font-weight:500}
+.hero .headline span{color:#64748b;margin:0 8px}
+.hero .summary{max-width:860px;margin:0 auto;font-size:16px;color:#cbd5e1;text-wrap:pretty}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;max-width:960px;margin:34px auto 0}
+.metric{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:16px 12px;backdrop-filter:blur(6px)}
+.metric b{display:block;font-size:22px;color:#fff;font-weight:700;letter-spacing:-.01em}
+.metric span{display:block;font-size:13px;line-height:1.4;color:#94a3b8;margin-top:2px}
+.hero-cta{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:32px}
+.btn{display:inline-flex;align-items:center;gap:8px;font:600 14.5px/1 'Inter',sans-serif;padding:13px 20px;border-radius:11px;border:1px solid transparent;cursor:pointer;transition:transform .15s,box-shadow .2s,background .2s,border-color .2s;white-space:nowrap}
+.btn:active{transform:scale(.97)}
+.btn svg{width:17px;height:17px}
+.btn-primary{background:var(--blue);color:#fff;box-shadow:0 10px 24px -10px rgba(37,99,235,.8)}
+.btn-primary:hover{background:#1d4ed8}
+.btn-light{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.22)}
+.btn-light:hover{background:rgba(255,255,255,.15)}
+
+/* NAV */
+.nav{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line);box-shadow:0 4px 18px -12px rgba(15,23,42,.25)}
+.nav .wrap{display:flex;align-items:center;justify-content:center;gap:6px;height:62px}
+.nav ul{display:flex;list-style:none;gap:2px;overflow-x:auto;scrollbar-width:none}
+.nav ul::-webkit-scrollbar{display:none}
+.nav ul a{display:block;font-size:14px;font-weight:600;color:var(--ink);padding:8px 11px;border-radius:8px;white-space:nowrap;transition:background .2s,color .2s}
+.nav ul a:hover{background:#eef2ff;color:var(--blue)}
+.nav ul a.active{color:var(--blue);background:#eff6ff}
+.lang{display:flex;gap:4px;margin-left:12px;flex-shrink:0}
+.lang button{font:700 12.5px 'Inter',sans-serif;padding:6px 10px;border-radius:7px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+.lang button.on{background:var(--blue);border-color:var(--blue);color:#fff}
+
+/* SECTIONS */
+main{padding-bottom:20px}
+.block{padding-top:64px}
+.line-head{margin-bottom:22px}
+.line-head h2{font-size:clamp(22px,2.6vw,28px);font-weight:800;color:var(--ink);letter-spacing:-.02em;line-height:1.25}
+.line-head h2 small{color:var(--dim);font-weight:600}
+.line-head p{color:var(--dim);font-size:15px;margin-top:8px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid #edf1f7;border-left:4px solid var(--c,var(--blue));padding:26px;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-2px);box-shadow:0 1px 2px rgba(15,23,42,.05),0 16px 32px -14px rgba(15,23,42,.2)}
+.card h3{font-size:18px;font-weight:700;color:var(--ink);letter-spacing:-.01em;line-height:1.3;margin-bottom:10px}
+.card p{color:var(--muted);font-size:15px}
+.kicker{font-size:11.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--c,var(--blue));margin-bottom:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:20px}
+.grid.two{grid-template-columns:repeat(2,1fr)}
+.proj{display:flex;flex-direction:column}
+.value{background:#f8fafc;border:1px solid var(--line);border-radius:11px;padding:12px 14px;margin:16px 0;font-size:14px;color:var(--text)}
+.value b{color:var(--ink)}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:auto}
+.tag{font-size:12.5px;font-weight:500;padding:4px 10px;border-radius:999px;background:var(--tb,#e0f2fe);color:var(--tc,#075985)}
+.repo{font-size:13.5px;margin:-4px 0 14px;color:var(--dim)}
+.repo a{color:var(--blue);font-weight:600}
+.repo a:hover{text-decoration:underline}
+.c-sky{--c:var(--sky);--tb:#e0f2fe;--tc:#075985}
+.c-green{--c:var(--green);--tb:#d1fae5;--tc:#065f46}
+.c-indigo{--c:var(--indigo);--tb:#e0e7ff;--tc:#3730a3}
+.c-amber{--c:var(--amber);--tb:#fef3c7;--tc:#92400e}
+.c-rose{--c:var(--rose);--tb:#fce7f3;--tc:#9d174d}
+.c-blue{--c:var(--blue);--tb:#dbeafe;--tc:#1e40af}
+
+/* ABOUT */
+.about{display:grid;grid-template-columns:1.6fr 1fr;gap:20px}
+.about .card p{margin-bottom:12px}
+.about .card p:last-child{margin-bottom:0}
+.about strong{color:var(--ink)}
+.kv{list-style:none;display:grid;gap:14px}
+.kv li{font-size:14.5px;color:var(--muted)}
+.kv li b{display:block;color:var(--ink);font-size:14.5px}
+
+/* EXPERIENCE */
+.jobs{display:grid;gap:18px}
+.job-top{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;align-items:flex-start}
+.org{color:var(--c);font-weight:600;font-size:15px}
+.org span{color:var(--dim);font-weight:400}
+.period{font-size:13px;font-weight:600;color:var(--muted);background:#f1f5f9;padding:5px 11px;border-radius:8px;white-space:nowrap}
+.job ul{margin:14px 0 0 18px;color:var(--muted);font-size:15px;display:grid;gap:6px}
+.job ul li::marker{color:var(--c)}
+.job .tags{margin-top:16px}
+
+/* CERTS */
+.certs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.cert{padding:20px 22px}
+.cert h3{font-size:16px;margin-bottom:6px}
+.cert .meta{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.cert .meta span:last-child{font-size:13px;font-weight:600;color:var(--dim)}
+.cert p{font-size:14px}
+
+/* EDUCATION */
+.edu{display:grid;grid-template-columns:1.6fr 1fr;gap:20px}
+.progress{margin-top:20px}
+.progress-top{display:flex;justify-content:space-between;font-size:13.5px;color:var(--muted);margin-bottom:8px}
+.progress-top b{color:var(--ink)}
+.cycles{display:grid;grid-template-columns:repeat(10,1fr);gap:5px}
+.cycles i{height:9px;border-radius:4px;background:linear-gradient(90deg,var(--blue),var(--indigo))}
+.cycles i.next{background:none;border:1.5px dashed var(--indigo)}
+.facts{display:grid;gap:12px}
+.fact{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px}
+.fact span{display:block;font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
+.fact b{color:var(--ink);font-size:16px}
+
+/* SKILLS */
+.lines{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin-bottom:22px}
+.lines .card{padding:20px 22px}
+.lines h3{font-size:16px;margin-bottom:6px}
+.lines p{font-size:14px}
+.cloud{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow)}
+.legend{display:flex;flex-wrap:wrap;gap:16px;font-size:13px;color:var(--dim);margin-bottom:16px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.cloud .tags > span{font-size:13px;padding:6px 12px;border-radius:999px;font-weight:500}
+.lv-int{background:#dbeafe;color:#1e3a8a}
+.lv-bas{background:#f1f5f9;color:#334155;border:1px solid #e2e8f0}
+.lv-exp{background:#d1fae5;color:#065f46}
+.soft{display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:center;margin-top:20px;padding-top:20px;border-top:1px solid var(--line)}
+.soft .big{font-size:40px;font-weight:800;color:var(--blue);line-height:1}
+.soft .big small{display:block;font-size:13px;font-weight:600;color:var(--dim);margin-top:4px}
+
+/* CONTACT */
+.contact{margin-top:72px;background:linear-gradient(160deg,#0b1222,#111a33 55%,#1e1b4b);color:#e2e8f0;border-radius:22px;padding:48px;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.contact h2{color:#fff;font-size:clamp(24px,3vw,32px);letter-spacing:-.02em;line-height:1.2;margin-bottom:12px}
+.contact p{color:#cbd5e1}
+.clist{display:grid;gap:10px}
+.citem{display:flex;align-items:center;gap:14px;padding:14px 16px;border:1px solid rgba(255,255,255,.12);border-radius:13px;background:rgba(255,255,255,.05);transition:background .2s,border-color .2s}
+a.citem:hover{background:rgba(255,255,255,.1);border-color:rgba(96,165,250,.5)}
+.citem .ci{width:38px;height:38px;border-radius:10px;background:rgba(96,165,250,.15);color:#93c5fd;display:grid;place-items:center;flex-shrink:0}
+.citem .ci svg{width:18px;height:18px}
+.citem small{display:block;font-size:11.5px;color:#94a3b8;text-transform:uppercase;letter-spacing:.07em;font-weight:600}
+.citem b{color:#fff;font-weight:600;font-size:15px;word-break:break-all}
+.cvs{margin-top:26px}
+.cvs h3{font-size:15px;color:#fff;margin-bottom:12px}
+.cvs-grid{display:flex;flex-wrap:wrap;gap:8px}
+.cvs-grid a{display:inline-flex;align-items:center;gap:7px;font-size:13.5px;font-weight:600;padding:9px 13px;border-radius:10px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);color:#fff;transition:background .2s}
+.cvs-grid a:hover{background:var(--blue);border-color:var(--blue)}
+.cvs-grid svg{width:15px;height:15px}
+footer{text-align:center;color:var(--dim);font-size:13.5px;padding:36px 16px 40px}
+
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:980px){
+  .metrics{grid-template-columns:repeat(2,1fr)}
+  .about,.edu,.contact{grid-template-columns:1fr}
+  .certs{grid-template-columns:1fr 1fr}
+  .grid.two{grid-template-columns:1fr}
+  .contact{padding:34px}
+  .nav .wrap{justify-content:space-between}
+}
+@media (max-width:640px){
+  .wrap{padding:0 16px}
+  .hero{padding:60px 0 52px}
+  .metrics{gap:10px}
+  .metric b{font-size:19px}
+  .grid,.certs{grid-template-columns:1fr}
+  .card{padding:22px 20px}
+  .soft{grid-template-columns:1fr;gap:14px}
+  .contact{padding:26px 20px;border-radius:18px}
+  .block{padding-top:52px}
+  .lang{margin-left:6px}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
+@media print{.nav,.hero-cta,.lang{display:none!important}.reveal{opacity:1;transform:none}.card{box-shadow:none}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="i-dl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5"/><path d="M12 15V3"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.1 9.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+  <symbol id="i-in" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.850-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></symbol>
+  <symbol id="i-gh" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.870-1.37-3.87-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+</defs></svg>
+
+<!-- HERO -->
+<header class="hero" id="inicio">
+  <div class="wrap">
+    <div class="avail"><i></i><span data-en="Available · immediate start">Disponible · inicio inmediato</span></div>
+    <h1>Oscar Gutiérrez Rojas</h1>
+    <p class="headline" data-en="Networks &amp; Telecommunications<span>|</span>IT Support<span>|</span>Cybersecurity">Redes y Telecomunicaciones<span>|</span>Soporte TI<span>|</span>Ciberseguridad</p>
+    <p class="summary" data-en="Portfolio of a Systems and Computer Engineering student (UTP) with 1.5 years of hands-on work in FTTH fiber networks, LAN/Wi-Fi infrastructure, user support with Microsoft 365, network analysis with Nmap and Wireshark, and data management. Looking for an internship or junior role in NOC, Help Desk, Cybersecurity/SOC or Databases and Reporting.">Portafolio de un estudiante de Ingeniería de Sistemas e Informática (UTP) con 1 año y 6 meses de trabajo real en redes de fibra óptica FTTH, infraestructura LAN/Wi-Fi, soporte a usuarios con Microsoft 365, análisis de redes con Nmap y Wireshark, y gestión de datos. Busco prácticas o un puesto junior en NOC, Mesa de Ayuda, Ciberseguridad/SOC o Bases de datos y reportes.</p>
+    <div class="metrics">
+      <div class="metric"><b data-en="1.5 years">1,5 años</b><span data-en="Networks, telecom and IT support">Redes, telecom y soporte TI</span></div>
+      <div class="metric"><b>FTTH</b><span data-en="NAP boxes, splice closures, ONT, fusion">NAP, mufas, ONT y fusión</span></div>
+      <div class="metric"><b data-en="Security">Seguridad</b><span>Fortinet FCF · ISO/IEC 27001</span></div>
+      <div class="metric"><b>CCNA</b><span data-en="ITN · SRWE (Cisco courses)">ITN · SRWE (cursos Cisco)</span></div>
+    </div>
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="#contacto"><svg><use href="#i-dl"/></svg><span data-en="Download CV">Descargar CV</span></a>
+      <a class="btn btn-light" href="mailto:oscoscantonio@gmail.com"><svg><use href="#i-mail"/></svg><span data-en="Contact me">Contactar</span></a>
+      <a class="btn btn-light" href="https://www.linkedin.com/in/oscar-gutierrez-rojas-398091379" target="_blank" rel="noopener"><svg><use href="#i-in"/></svg>LinkedIn</a>
+    </div>
+  </div>
+</header>
+
+<nav class="nav" aria-label="Secciones">
+  <div class="wrap">
+    <ul id="menu">
+      <li><a href="#sobre-mi" data-en="About">Sobre mí</a></li>
+      <li><a href="#redes" data-en="Networks">Redes</a></li>
+      <li><a href="#soporte" data-en="Support">Soporte</a></li>
+      <li><a href="#seguridad" data-en="Security">Seguridad</a></li>
+      <li><a href="#datos" data-en="Data">Datos</a></li>
+      <li><a href="#proyectos" data-en="Projects">Proyectos</a></li>
+      <li><a href="#experiencia" data-en="Experience">Experiencia</a></li>
+      <li><a href="#certificaciones" data-en="Certifications">Certificaciones</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contacto" data-en="Contact">Contacto</a></li>
+    </ul>
+    <div class="lang" role="group" aria-label="Idioma"><button id="btnES" class="on">ES</button><button id="btnEN">EN</button></div>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <section class="block" id="sobre-mi">
+    <div class="about">
+      <div class="card c-blue reveal">
+        <h3 data-en="About me">Sobre mí</h3>
+        <p data-en="I am a <strong>Systems and Computer Engineering</strong> student at Universidad Tecnológica del Perú (9th semester completed, expected graduation August 2027). I have <strong>1 year and 6 months of experience</strong> in networks, telecommunications and IT support, combining field work with user support.">Soy estudiante de <strong>Ingeniería de Sistemas e Informática</strong> en la Universidad Tecnológica del Perú (noveno ciclo aprobado, egreso previsto en agosto de 2027). Tengo <strong>1 año y 6 meses de experiencia</strong> en redes, telecomunicaciones y soporte TI, combinando trabajo de campo con atención a usuarios.</p>
+        <p data-en="At <strong>X-LINK Telecom</strong> I installed and maintained FTTH network equipment, repaired fiber in the field with fusion splicing and, under supervision, analyzed networks with Nmap and Wireshark. At <strong>BTS SITE</strong> I configured routers, switches and access points and kept the IT inventory. Before that, I spent almost two years at the <strong>Public Defender's Office</strong> managing client data with accuracy and confidentiality.">En <strong>X-LINK Telecom</strong> instalé y mantuve equipos de la red FTTH, reparé fibra en campo con empalmes por fusión y, bajo supervisión, analicé redes con Nmap y Wireshark. En <strong>BTS SITE</strong> configuré routers, switches y puntos de acceso, y llevé el inventario tecnológico. Antes trabajé casi dos años en la <strong>Defensoría Pública</strong> gestionando datos de clientes con exactitud y confidencialidad.</p>
+        <p data-en="I am certified in <strong>Fortinet FCF</strong> and <strong>ISO/IEC 27001:2022 Foundation</strong>, and I completed Cisco's CCNA courses (ITN and SRWE), Network Defense and Cyber Threat Management.">Estoy certificado en <strong>Fortinet FCF</strong> e <strong>ISO/IEC 27001:2022 Foundation</strong>, y completé los cursos CCNA de Cisco (ITN y SRWE), Network Defense y Cyber Threat Management.</p>
+      </div>
+      <div class="card c-green reveal">
+        <h3 data-en="What I'm looking for">Lo que busco</h3>
+        <ul class="kv">
+          <li><b data-en="Internship or junior role">Prácticas o puesto junior</b><span data-en="NOC, Help Desk (level 1), Cybersecurity Analyst / SOC, Databases and Reporting">NOC, Mesa de Ayuda (nivel 1), Analista de Ciberseguridad / SOC, Bases de datos y reportes</span></li>
+          <li><b data-en="Availability">Disponibilidad</b><span data-en="Immediate start · full time · rotating shifts / 24x7">Inicio inmediato · tiempo completo · turnos rotativos / 24x7</span></li>
+          <li><b data-en="Work mode">Modalidad</b><span data-en="On-site in Lima, hybrid or remote · able to travel">Presencial en Lima, híbrido o remoto · disponibilidad para viajar</span></li>
+          <li><b data-en="Location">Ubicación</b><span data-en="Lima (Jesús María) and Ica, Peru">Lima (Jesús María) e Ica, Perú</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="redes">
+    <div class="line-head reveal">
+      <h2 data-en="First line — Networks &amp; Telecommunications <small>(FTTH / NOC)</small>">Primera línea — Redes y Telecomunicaciones <small>(FTTH / NOC)</small></h2>
+      <p data-en="Field and office work on FTTH fixed networks, LAN/Wi-Fi infrastructure and equipment monitoring.">Trabajo de campo y de oficina en red fija FTTH, infraestructura LAN/Wi-Fi y monitoreo de equipos.</p>
+    </div>
+    <div class="grid two">
+      <article class="card proj c-sky reveal">
+        <div class="kicker" data-en="Fiber optics · FTTH">Fibra óptica · FTTH</div>
+        <h3 data-en="FTTH network installation and maintenance">Instalación y mantenimiento de red FTTH</h3>
+        <p data-en="At X-LINK Telecom I installed and maintained NAP boxes and splice closures on the fixed FTTH network, and installed and configured customers' Huawei ONT/routers.">En X-LINK Telecom instalé y di mantenimiento a cajas NAP y mufas de la red fija FTTH, e instalé y configuré ONT/routers Huawei de clientes.</p>
+        <div class="value" data-en="<b>Value:</b> customers connected with properly configured equipment and a distribution network kept in good condition."><b>Valor:</b> clientes conectados con equipos bien configurados y una red de distribución en buen estado.</div>
+        <div class="tags"><span class="tag">FTTH</span><span class="tag" data-en="NAP boxes">Cajas NAP</span><span class="tag" data-en="Splice closures">Mufas</span><span class="tag">ONT Huawei</span></div>
+      </article>
+      <article class="card proj c-sky reveal">
+        <div class="kicker" data-en="Field · Fault repair">Campo · Averías</div>
+        <h3 data-en="Fiber optic repair">Reparación de fibra óptica</h3>
+        <p data-en="I repaired fiber optic faults in the field, including fusion splices with a fusion splicer.">Reparé averías de fibra óptica en campo, incluidos empalmes con fusionadora.</p>
+        <div class="value" data-en="<b>Value:</b> service restored right where the fault is, on the customer's line."><b>Valor:</b> restablecer el servicio directamente donde está la falla, en la línea del cliente.</div>
+        <div class="tags"><span class="tag" data-en="Fusion splicer">Fusionadora</span><span class="tag" data-en="Splicing">Empalmes</span><span class="tag" data-en="Field diagnosis">Diagnóstico en campo</span></div>
+      </article>
+      <article class="card proj c-sky reveal">
+        <div class="kicker">LAN · Wi-Fi</div>
+        <h3 data-en="Business networks">Redes empresariales</h3>
+        <p data-en="At BTS SITE I installed, configured and maintained routers, switches and Wi-Fi access points, and handled connectivity incidents.">En BTS SITE instalé, configuré y di mantenimiento a routers, switches y puntos de acceso Wi-Fi, y atendí incidencias de conectividad.</p>
+        <div class="value" data-en="<b>Value:</b> stable connectivity so users can keep working."><b>Valor:</b> conectividad estable para que los usuarios sigan trabajando.</div>
+        <div class="tags"><span class="tag">Routers</span><span class="tag">Switches</span><span class="tag">Access Points</span><span class="tag">TCP/IP</span></div>
+      </article>
+      <article class="card proj c-sky reveal">
+        <div class="kicker" data-en="NOC · Monitoring">NOC · Monitoreo</div>
+        <h3 data-en="Network monitoring and fundamentals">Monitoreo y fundamentos de red</h3>
+        <p data-en="Monitoring the status of ONTs, routers, links and alarms. Foundation from Cisco CCNA courses: OSI model, IPv4 and subnetting, VLAN, STP, DHCP, static routing and DNS.">Seguimiento del estado de ONT, routers, enlaces y alarmas. Base de los cursos CCNA de Cisco: modelo OSI, IPv4 y subnetting, VLAN, STP, DHCP, enrutamiento estático y DNS.</p>
+        <div class="value" data-en="<b>Value:</b> spotting failures early and understanding where in the network they occur."><b>Valor:</b> detectar fallas a tiempo y entender en qué punto de la red ocurren.</div>
+        <div class="tags"><span class="tag" data-en="Monitoring">Monitoreo</span><span class="tag">Subnetting</span><span class="tag">VLAN</span><span class="tag">Packet Tracer</span></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="block" id="soporte">
+    <div class="line-head reveal">
+      <h2 data-en="Second line — IT Support / Help Desk">Segunda línea — Soporte TI / Mesa de Ayuda</h2>
+      <p data-en="Day-to-day user support, incident tracking and IT asset control.">Atención a usuarios en el día a día, seguimiento de incidencias y control de activos TI.</p>
+    </div>
+    <div class="grid">
+      <article class="card proj c-green reveal">
+        <div class="kicker">Help Desk</div>
+        <h3 data-en="User support">Soporte a usuarios</h3>
+        <p data-en="Technical support on Windows and Microsoft 365 (Teams, OneDrive, SharePoint), on-site and remote, logging every incident in a ticketing system.">Soporte técnico en Windows y Microsoft 365 (Teams, OneDrive, SharePoint), presencial y remoto, registrando cada incidencia en el sistema de tickets.</p>
+        <div class="value" data-en="<b>Value:</b> users get back to work quickly and every incident stays documented."><b>Valor:</b> usuarios que vuelven a trabajar rápido y cada incidencia queda documentada.</div>
+        <div class="tags"><span class="tag" data-en="Ticketing">Tickets</span><span class="tag">Microsoft 365</span><span class="tag">Windows</span><span class="tag" data-en="Remote support">Soporte remoto</span></div>
+      </article>
+      <article class="card proj c-green reveal">
+        <div class="kicker" data-en="IT assets">Activos TI</div>
+        <h3 data-en="Technology inventory">Inventario tecnológico</h3>
+        <p data-en="I kept the IT inventory at BTS SITE and supported printers and peripherals.">Llevé el control del inventario tecnológico en BTS SITE y di soporte a impresoras y periféricos.</p>
+        <div class="value" data-en="<b>Value:</b> knowing which equipment exists, where it is and what state it is in."><b>Valor:</b> saber qué equipos hay, dónde están y en qué estado se encuentran.</div>
+        <div class="tags"><span class="tag" data-en="Inventory">Inventario</span><span class="tag" data-en="Printers">Impresoras</span><span class="tag" data-en="Peripherals">Periféricos</span></div>
+      </article>
+      <article class="card proj c-green reveal">
+        <div class="kicker">Hardware</div>
+        <h3 data-en="Hardware troubleshooting">Diagnóstico de hardware</h3>
+        <p data-en="At Recreativos Fargo I handled slot machine hardware and fixed common faults.">En Recreativos Fargo manipulé hardware de máquinas tragamonedas y solucioné fallas comunes.</p>
+        <div class="value" data-en="<b>Value:</b> equipment back in operation without waiting for outside service."><b>Valor:</b> equipos de vuelta en operación sin esperar a un servicio externo.</div>
+        <div class="tags"><span class="tag">Hardware</span><span class="tag" data-en="Troubleshooting">Solución de fallas</span></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="block" id="seguridad">
+    <div class="line-head reveal">
+      <h2 data-en="Third line — Cybersecurity">Tercera línea — Ciberseguridad</h2>
+      <p data-en="Network analysis in real work, plus certified training in information security and network defense.">Análisis de redes en trabajo real y formación certificada en seguridad de la información y defensa de red.</p>
+    </div>
+    <div class="grid two">
+      <article class="card proj c-indigo reveal">
+        <div class="kicker" data-en="Network analysis">Análisis de red</div>
+        <h3 data-en="Scanning and traffic capture">Escaneo y captura de tráfico</h3>
+        <p data-en="At X-LINK Telecom, under supervision, I scanned ports and services with Nmap and captured traffic with Wireshark to support network and vulnerability analysis and access control.">En X-LINK Telecom, bajo supervisión, escaneé puertos y servicios con Nmap y capturé tráfico con Wireshark como apoyo al análisis de redes y vulnerabilidades y al control de accesos.</p>
+        <div class="value" data-en="<b>Value:</b> visibility of which services are exposed and what traffic is flowing on the network."><b>Valor:</b> visibilidad de qué servicios están expuestos y qué tráfico circula en la red.</div>
+        <div class="tags"><span class="tag">Nmap</span><span class="tag">Wireshark</span><span class="tag" data-en="Access control">Control de accesos</span></div>
+      </article>
+      <article class="card proj c-indigo reveal">
+        <div class="kicker" data-en="Information security">Seguridad de la información</div>
+        <h3>ISO/IEC 27001:2022</h3>
+        <p data-en="Foundation certification (CertiProf): information security management, policies, compliance and access control.">Certificación Foundation (CertiProf): gestión de la seguridad de la información, políticas, cumplimiento y control de accesos.</p>
+        <div class="value" data-en="<b>Value:</b> understanding how to protect information with clear rules, not just tools."><b>Valor:</b> entender cómo proteger la información con reglas claras, no solo con herramientas.</div>
+        <div class="tags"><span class="tag">ISO 27001</span><span class="tag" data-en="Policies">Políticas</span><span class="tag" data-en="Compliance">Cumplimiento</span></div>
+      </article>
+      <article class="card proj c-indigo reveal">
+        <div class="kicker" data-en="Network defense">Defensa de red</div>
+        <h3 data-en="Cybersecurity fundamentals">Fundamentos de ciberseguridad</h3>
+        <p data-en="Fortinet FCF plus Cisco Network Defense and Cyber Threat Management: firewall, IDS/IPS and SIEM concepts. Basic practice with Kali Linux, ethical hacking and OWASP Top 10 (SQL Injection, XSS).">Fortinet FCF y los cursos Cisco Network Defense y Cyber Threat Management: conceptos de firewall, IDS/IPS y SIEM. Práctica básica con Kali Linux, hacking ético y OWASP Top 10 (SQL Injection, XSS).</p>
+        <div class="value" data-en="<b>Value:</b> a solid base to grow into a SOC or junior security analyst role."><b>Valor:</b> una base sólida para crecer en un SOC o como analista de seguridad junior.</div>
+        <div class="tags"><span class="tag">Firewall</span><span class="tag">IDS/IPS</span><span class="tag">SIEM</span><span class="tag">Kali Linux</span><span class="tag">OWASP</span></div>
+      </article>
+      <article class="card proj c-indigo reveal">
+        <div class="kicker" data-en="Awareness">Concientización</div>
+        <h3 data-en="Phishing prevention">Prevención de phishing</h3>
+        <p data-en="Certified Phishing Prevention Specialist (CPPS) from Hack &amp; Fix and CAPC from CertiProf.">Certified Phishing Prevention Specialist (CPPS) de Hack &amp; Fix y CAPC de CertiProf.</p>
+        <div class="value" data-en="<b>Value:</b> recognizing and reporting attacks that target people, the most common entry point."><b>Valor:</b> reconocer y reportar ataques dirigidos a las personas, la puerta de entrada más común.</div>
+        <div class="tags"><span class="tag">CPPS</span><span class="tag">CAPC</span><span class="tag">Phishing</span></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="block" id="datos">
+    <div class="line-head reveal">
+      <h2 data-en="Fourth line — Databases &amp; Reporting">Cuarta línea — Bases de Datos y Reportes</h2>
+      <p data-en="Recording and organizing information, and turning it into queries and dashboards.">Registro y orden de la información, y su uso en consultas y tableros.</p>
+    </div>
+    <div class="grid">
+      <article class="card proj c-amber reveal">
+        <div class="kicker" data-en="Data management">Gestión de datos</div>
+        <h3 data-en="Client data records">Registro de datos de clientes</h3>
+        <p data-en="Almost two years at the Public Defender's Office recording and managing client data in Excel and Word, and preparing presentations in PowerPoint and Canva.">Casi dos años en la Defensoría Pública registrando y gestionando datos de clientes en Excel y Word, y elaborando presentaciones en PowerPoint y Canva.</p>
+        <div class="value" data-en="<b>Value:</b> orderly, accurate and confidential information."><b>Valor:</b> información ordenada, exacta y confidencial.</div>
+        <div class="tags"><span class="tag">Excel</span><span class="tag">Word</span><span class="tag">PowerPoint</span><span class="tag">Canva</span></div>
+      </article>
+      <article class="card proj c-amber reveal">
+        <div class="kicker" data-en="Databases">Bases de datos</div>
+        <h3 data-en="SQL Server and relational models">SQL Server y modelos relacionales</h3>
+        <p data-en="Intermediate level in SQL Server and relational databases; INEI course on Databases with Intermediate Excel.">Manejo intermedio de SQL Server y bases de datos relacionales; curso Base de Datos con Excel Intermedio del INEI.</p>
+        <div class="value" data-en="<b>Value:</b> well-structured data that can be queried without errors."><b>Valor:</b> datos bien estructurados que se pueden consultar sin errores.</div>
+        <div class="tags"><span class="tag">SQL Server</span><span class="tag" data-en="Relational DB">BD relacionales</span><span class="tag">Excel (INEI)</span></div>
+      </article>
+      <article class="card proj c-amber reveal">
+        <div class="kicker" data-en="Reporting">Reportes</div>
+        <h3 data-en="Power BI dashboards">Tableros en Power BI</h3>
+        <p data-en="Building dashboards in Power BI to track indicators, alongside documenting incidents and controlling inventory in my IT roles.">Elaboración de dashboards en Power BI para seguir indicadores, junto con la documentación de incidencias y el control de inventario de mis puestos en TI.</p>
+        <div class="value" data-en="<b>Value:</b> indicators that can be understood at a glance."><b>Valor:</b> indicadores que se entienden de un vistazo.</div>
+        <div class="tags"><span class="tag">Power BI</span><span class="tag">Dashboards</span><span class="tag" data-en="KPIs">Indicadores</span></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="block" id="proyectos">
+    <div class="line-head reveal">
+      <h2 data-en="Fifth line — Academic projects">Quinta línea — Proyectos académicos</h2>
+      <p data-en="Team projects where I applied systems architecture, project management and IT management frameworks.">Proyectos de equipo donde apliqué arquitectura de sistemas, gestión de proyectos y marcos de gestión de TI.</p>
+    </div>
+    <div class="grid two">
+      <article class="card proj c-rose reveal">
+        <div class="kicker" data-en="Capstone II: Systems · 2026">Curso Integrador II: Sistemas · 2026</div>
+        <h3 data-en="Pest monitoring and detection system for vineyards">Sistema de monitoreo y detección de plagas en vid</h3>
+        <p data-en="Intelligent system to monitor and detect pests in the vineyards of an agricultural company in Ica. Built in six sprints and deployed with a web platform, cloud database and mobile app. <b>My role:</b> Project Manager and architecture lead of a four-person team.">Sistema inteligente para monitorear y detectar plagas en los cultivos de vid de una empresa agrícola de Ica. Desarrollado en seis sprints y desplegado con plataforma web, base de datos en la nube y app móvil. <b>Mi rol:</b> Project Manager y líder de arquitectura de un equipo de cuatro integrantes.</p>
+        <div class="value" data-en="<b>Value:</b> early pest alerts for the field team instead of relying only on manual inspection."><b>Valor:</b> alertas tempranas de plagas para el equipo de campo, sin depender solo de la inspección manual.</div>
+        <div class="repo"><span data-en="Repository:">Repositorio:</span> <a href="https://github.com/Oscar20024/simdpcvar-documentacion" target="_blank" rel="noopener">simdpcvar-documentacion</a></div>
+        <div class="tags"><span class="tag">Scrum</span><span class="tag">VPS</span><span class="tag">Supabase</span><span class="tag" data-en="Mobile app">App móvil</span><span class="tag">Jira</span></div>
+      </article>
+      <article class="card proj c-rose reveal">
+        <div class="kicker" data-en="Service-Oriented Architecture · 2026">Arquitectura Orientada a Servicios · 2026</div>
+        <h3 data-en="SOA architecture to follow up at-risk students">Arquitectura SOA para seguimiento de estudiantes en riesgo</h3>
+        <p data-en="Design of a service-oriented architecture to follow up students at risk of dropping out in a school in Ica, with a demonstration web prototype.">Diseño de una arquitectura orientada a servicios para dar seguimiento a estudiantes en riesgo escolar en una institución educativa de Ica, con prototipo web de demostración.</p>
+        <div class="value" data-en="<b>Value:</b> separate services that share student information without duplicating it."><b>Valor:</b> servicios separados que comparten la información del estudiante sin duplicarla.</div>
+        <div class="tags"><span class="tag">SOA</span><span class="tag" data-en="Orchestration">Orquestación</span><span class="tag" data-en="Web prototype">Prototipo web</span></div>
+      </article>
+      <article class="card proj c-rose reveal">
+        <div class="kicker" data-en="Enterprise Architecture">Arquitectura Empresarial</div>
+        <h3 data-en="Mercado Modelo: local market web directory">Mercado Modelo: directorio web de un mercado local</h3>
+        <p data-en="Mobile-first web platform so shoppers can find the stalls of a local market, with an interactive map built in code and structured around the TOGAF ADM cycle.">Plataforma web mobile-first para que los compradores ubiquen los puestos de un mercado local, con mapa interactivo construido en código y estructurada según el ciclo TOGAF ADM.</p>
+        <div class="value" data-en="<b>Value:</b> shoppers find a stall from their phone."><b>Valor:</b> el comprador encuentra un puesto desde su celular.</div>
+        <div class="tags"><span class="tag">TOGAF ADM</span><span class="tag">React</span><span class="tag">Vite</span><span class="tag" data-en="Interactive SVG">SVG interactivo</span></div>
+      </article>
+      <article class="card proj c-rose reveal">
+        <div class="kicker" data-en="IT Governance and Service Quality · 2026">Gobierno y Calidad de Servicios TI · 2026</div>
+        <h3 data-en="IT management and governance cases">Casos de gestión y gobierno de TI</h3>
+        <p data-en="Analysis and proposals on business cases: an IT Governance diagnosis with COBIT 2019 for a telecom company, service management with ITIL 4, ISO/IEC 20000-1 readiness and ITIL–PMBOK integration.">Análisis y propuestas sobre casos empresariales: diagnóstico de Gobierno de TI con COBIT 2019 para una empresa de telecomunicaciones, gestión de servicios con ITIL 4, preparación para ISO/IEC 20000-1 e integración ITIL–PMBOK.</p>
+        <div class="value" data-en="<b>Value:</b> understanding how IT is organized, measured and improved inside a company."><b>Valor:</b> entender cómo se organiza, mide y mejora la TI dentro de una empresa.</div>
+        <div class="tags"><span class="tag">COBIT 2019</span><span class="tag">ITIL 4</span><span class="tag">ISO/IEC 20000-1</span><span class="tag">PMBOK</span></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="block" id="experiencia">
+    <div class="line-head reveal">
+      <h2 data-en="Professional experience">Experiencia profesional</h2>
+      <p data-en="Most recent first.">De la más reciente a la más antigua.</p>
+    </div>
+    <div class="jobs">
+      <article class="card job c-blue reveal">
+        <div class="job-top">
+          <div><h3 data-en="Telecommunications and IT Support Intern">Practicante de Telecomunicaciones y Soporte TI</h3><div class="org">X-LINK Telecom <span>· Ica</span></div></div>
+          <span class="period">01/2026 – 09/2026</span>
+        </div>
+        <ul>
+          <li data-en="Installed and maintained NAP boxes and splice closures on the fixed FTTH network; installed and configured customers' Huawei ONT/routers.">Instalé y di mantenimiento a cajas NAP y mufas de la red fija FTTH; instalé y configuré ONT/routers Huawei de clientes.</li>
+          <li data-en="Repaired fiber optic faults in the field, including fusion splices.">Reparé averías de fibra óptica en campo, incluidos empalmes con fusionadora.</li>
+          <li data-en="Supported users, also remotely, using Microsoft 365; documented the incidents handled.">Brindé soporte a usuarios, también de forma remota, y usé Microsoft 365; documenté las incidencias atendidas.</li>
+          <li data-en="Under supervision, scanned ports and services with Nmap and captured traffic with Wireshark to support network and vulnerability analysis and access control.">Bajo supervisión, escaneé puertos y servicios con Nmap y capturé tráfico con Wireshark, como apoyo al análisis de redes y vulnerabilidades y al control de accesos.</li>
+        </ul>
+        <div class="tags"><span class="tag">FTTH</span><span class="tag">ONT Huawei</span><span class="tag" data-en="Fusion splicer">Fusionadora</span><span class="tag">Nmap</span><span class="tag">Wireshark</span><span class="tag">Microsoft 365</span></div>
+      </article>
+      <article class="card job c-blue reveal">
+        <div class="job-top">
+          <div><h3 data-en="Networks and Telecommunications Assistant">Asistente de Redes y Telecomunicaciones</h3><div class="org">BTS SITE S.A.C. <span>· Jesús María, Lima</span></div></div>
+          <span class="period">03/2025 – 11/2025</span>
+        </div>
+        <ul>
+          <li data-en="Installed, configured and maintained routers, switches and Wi-Fi access points.">Instalé, configuré y di mantenimiento a routers, switches y puntos de acceso Wi-Fi.</li>
+          <li data-en="Handled connectivity incidents and provided technical support to users.">Atendí incidencias de conectividad y brindé soporte técnico a usuarios.</li>
+          <li data-en="Kept the IT inventory under control.">Llevé el control del inventario tecnológico.</li>
+        </ul>
+        <div class="tags"><span class="tag">Routers</span><span class="tag">Switches</span><span class="tag">Access Points</span><span class="tag" data-en="IT inventory">Inventario TI</span></div>
+      </article>
+      <article class="card job c-blue reveal">
+        <div class="job-top">
+          <div><h3 data-en="Casino Operator">Operador de Casino</h3><div class="org">Recreativos Fargo</div></div>
+          <span class="period">01/2025 – 03/2025</span>
+        </div>
+        <ul><li data-en="Handled slot machine hardware and fixed common faults.">Manipulé hardware de máquinas tragamonedas y solucioné fallas comunes.</li></ul>
+      </article>
+      <article class="card job c-blue reveal">
+        <div class="job-top">
+          <div><h3 data-en="Data Entry Clerk">Digitador de Datos</h3><div class="org" data-en="Public Defender's Office">Defensoría Pública</div></div>
+          <span class="period">01/2021 – 09/2022</span>
+        </div>
+        <ul>
+          <li data-en="Recorded and managed client data in Excel and Word.">Registré y gestioné datos de clientes en Excel y Word.</li>
+          <li data-en="Prepared presentations in PowerPoint and Canva.">Elaboré presentaciones en PowerPoint y Canva.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section class="block" id="formacion">
+    <div class="line-head reveal"><h2 data-en="Education">Formación académica</h2></div>
+    <div class="edu">
+      <div class="card c-indigo reveal">
+        <div class="kicker">Universidad Tecnológica del Perú (UTP) · Ica</div>
+        <h3 data-en="Systems and Computer Engineering">Ingeniería de Sistemas e Informática</h3>
+        <p data-en="9th semester completed. The last semester (10th) is taken online in 2027, so I can work full time on site.">Noveno ciclo aprobado. El último ciclo (10.°) se cursa de forma virtual en 2027, lo que me permite trabajar a tiempo completo de manera presencial.</p>
+        <div class="progress">
+          <div class="progress-top"><span data-en="Degree progress">Avance de la carrera</span><b data-en="9 / 10 semesters">9 / 10 ciclos</b></div>
+          <div class="cycles"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="next"></i></div>
+        </div>
+      </div>
+      <div class="facts reveal">
+        <div class="fact"><span data-en="Period">Periodo</span><b>2020 – 08/2027</b></div>
+        <div class="fact"><span data-en="Expected graduation">Egreso previsto</span><b data-en="August 2027">Agosto de 2027</b></div>
+        <div class="fact"><span data-en="Last semester">Último ciclo</span><b data-en="Online · compatible with work">Virtual · compatible con trabajo</b></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="certificaciones">
+    <div class="line-head reveal">
+      <h2 data-en="Certifications and courses">Certificaciones y cursos</h2>
+      <p data-en="Training from Cisco, Fortinet, CertiProf, Hack &amp; Fix and INEI.">Formación de Cisco, Fortinet, CertiProf, Hack &amp; Fix e INEI.</p>
+    </div>
+    <div class="certs">
+      <article class="card cert c-indigo reveal"><div class="meta"><span class="tag" data-en="Certification">Certificación</span><span>2026</span></div><h3>Fortinet Certified Fundamentals in Cybersecurity (FCF)</h3><p>Fortinet</p></article>
+      <article class="card cert c-indigo reveal"><div class="meta"><span class="tag" data-en="Certification">Certificación</span><span>2025</span></div><h3>ISO/IEC 27001:2022 Foundation</h3><p data-en="CertiProf · plus Fundamentals course (Innova LG Solutions)">CertiProf · y curso de Fundamentos (Innova LG Solutions)</p></article>
+      <article class="card cert c-sky reveal"><div class="meta"><span class="tag" data-en="CCNA course">Curso CCNA</span><span>2025</span></div><h3>Introduction to Networks (ITN)</h3><p>Cisco Networking Academy</p></article>
+      <article class="card cert c-sky reveal"><div class="meta"><span class="tag" data-en="CCNA course">Curso CCNA</span><span>2025</span></div><h3>Switching, Routing and Wireless Essentials (SRWE)</h3><p>Cisco Networking Academy</p></article>
+      <article class="card cert c-sky reveal"><div class="meta"><span class="tag" data-en="Course">Curso</span><span>2025</span></div><h3>Network Defense</h3><p>Cisco Networking Academy (UTP)</p></article>
+      <article class="card cert c-sky reveal"><div class="meta"><span class="tag" data-en="Course">Curso</span><span>2025</span></div><h3>Cyber Threat Management</h3><p>Cisco Networking Academy (UTP)</p></article>
+      <article class="card cert c-amber reveal"><div class="meta"><span class="tag" data-en="Awareness">Concientización</span><span>2025</span></div><h3>Certified Phishing Prevention Specialist (CPPS)</h3><p>Hack &amp; Fix</p></article>
+      <article class="card cert c-amber reveal"><div class="meta"><span class="tag" data-en="Awareness">Concientización</span><span>2025</span></div><h3>CAPC</h3><p>CertiProf</p></article>
+      <article class="card cert c-green reveal"><div class="meta"><span class="tag" data-en="Course">Curso</span><span>2025</span></div><h3 data-en="Databases with Intermediate Excel">Base de Datos con Excel Intermedio</h3><p data-en="INEI · National Institute of Statistics and Informatics">INEI · Instituto Nacional de Estadística e Informática</p></article>
+    </div>
+  </section>
+
+  <section class="block" id="skills">
+    <div class="line-head reveal">
+      <h2 data-en="Main technical lines">Líneas técnicas principales</h2>
+      <p data-en="Where I can contribute from day one.">Dónde puedo aportar desde el primer día.</p>
+    </div>
+    <div class="lines">
+      <div class="card c-sky reveal"><h3 data-en="Networks &amp; FTTH">Redes y FTTH</h3><p data-en="Fiber, ONT, routers, switches, APs, TCP/IP and subnetting.">Fibra, ONT, routers, switches, AP, TCP/IP y subnetting.</p></div>
+      <div class="card c-green reveal"><h3 data-en="IT Support">Soporte TI</h3><p data-en="Windows, Microsoft 365, ticketing, remote support and inventory.">Windows, Microsoft 365, tickets, soporte remoto e inventario.</p></div>
+      <div class="card c-indigo reveal"><h3 data-en="Cybersecurity">Ciberseguridad</h3><p data-en="Nmap, Wireshark, ISO 27001, access control, firewall/IDS/SIEM concepts.">Nmap, Wireshark, ISO 27001, control de accesos, firewall/IDS/SIEM.</p></div>
+      <div class="card c-amber reveal"><h3 data-en="Data &amp; development">Datos y desarrollo</h3><p data-en="SQL Server, Power BI, Excel, Git/GitHub, Python and Linux.">SQL Server, Power BI, Excel, Git/GitHub, Python y Linux.</p></div>
+    </div>
+    <div class="cloud reveal">
+      <h3 style="font-size:18px;color:var(--ink);margin-bottom:10px" data-en="Technical areas">Áreas técnicas</h3>
+      <div class="legend"><span><i style="background:#93c5fd"></i><span data-en="Intermediate">Intermedio</span></span><span><i style="background:#6ee7b7"></i><span data-en="Used at work">Usado en el trabajo</span></span><span><i style="background:#cbd5e1"></i><span data-en="Basic (courses)">Básico (cursos)</span></span></div>
+      <div class="tags">
+        <span class="lv-int" data-en="Fiber optics / FTTH">Fibra óptica / FTTH</span><span class="lv-int">Routers</span><span class="lv-int">Switches</span><span class="lv-int" data-en="Access points">Puntos de acceso</span><span class="lv-int">LAN / Wi-Fi</span><span class="lv-int" data-en="Network monitoring">Monitoreo de red</span><span class="lv-int">TCP/IP</span><span class="lv-int" data-en="OSI model">Modelo OSI</span><span class="lv-int">IPv4 / Subnetting</span><span class="lv-int" data-en="Cisco networks">Redes Cisco</span><span class="lv-int" data-en="User support">Soporte a usuarios</span><span class="lv-int" data-en="Incident resolution">Resolución de incidencias</span><span class="lv-int" data-en="Network security">Seguridad de redes</span><span class="lv-int">SQL Server</span><span class="lv-int" data-en="Relational databases">Bases de datos relacionales</span><span class="lv-int">Power BI</span><span class="lv-int">Excel</span><span class="lv-int">Git / GitHub</span>
+        <span class="lv-exp" data-en="NAP boxes">Cajas NAP</span><span class="lv-exp" data-en="Splice closures">Mufas</span><span class="lv-exp">ONT Huawei</span><span class="lv-exp" data-en="Fusion splicer">Fusionadora</span><span class="lv-exp" data-en="Ticketing system">Sistema de tickets</span><span class="lv-exp" data-en="Remote support">Soporte remoto</span><span class="lv-exp">Windows</span><span class="lv-exp">Microsoft 365</span><span class="lv-exp">Teams</span><span class="lv-exp">OneDrive</span><span class="lv-exp">SharePoint</span><span class="lv-exp" data-en="Printers and peripherals">Impresoras y periféricos</span><span class="lv-exp" data-en="IT inventory">Inventario TI</span><span class="lv-exp">Word</span><span class="lv-exp">PowerPoint</span>
+        <span class="lv-bas">VLAN</span><span class="lv-bas">STP</span><span class="lv-bas">DHCP</span><span class="lv-bas" data-en="Static routing">Enrutamiento estático</span><span class="lv-bas">DNS</span><span class="lv-bas">Packet Tracer</span><span class="lv-bas">Nmap</span><span class="lv-bas">Wireshark</span><span class="lv-bas">Kali Linux</span><span class="lv-bas" data-en="Ethical hacking">Hacking ético</span><span class="lv-bas">OWASP Top 10</span><span class="lv-bas" data-en="Vulnerability analysis">Análisis de vulnerabilidades</span><span class="lv-bas">ISO/IEC 27001</span><span class="lv-bas">Firewall · IDS/IPS · SIEM</span><span class="lv-bas">Python</span><span class="lv-bas">Linux</span><span class="lv-bas">JavaScript / TypeScript</span><span class="lv-bas">APIs REST / JSON</span>
+      </div>
+      <div class="soft">
+        <div class="big">B1<small data-en="Intermediate English">Inglés intermedio</small></div>
+        <div class="tags">
+          <span class="tag c-blue" data-en="Teamwork">Trabajo en equipo</span><span class="tag c-blue" data-en="Problem solving">Resolución de problemas</span><span class="tag c-blue" data-en="Service orientation">Orientación al servicio</span><span class="tag c-blue" data-en="Accuracy with information">Orden y exactitud con la información</span><span class="tag c-blue" data-en="Confidentiality">Confidencialidad</span><span class="tag c-blue" data-en="Responsibility">Responsabilidad</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <div class="contact reveal">
+      <div>
+        <h2 data-en="Looking for someone for your IT team?">¿Buscas a alguien para tu equipo de TI?</h2>
+        <p data-en="I can start immediately in an internship or junior role, in Lima or Ica, on site, hybrid or remote. Write to me and I'll reply soon.">Puedo empezar de inmediato en prácticas o un puesto junior, en Lima o Ica, presencial, híbrido o remoto. Escríbeme y te respondo a la brevedad.</p>
+        <div class="cvs">
+          <h3 data-en="Download my CV by area (PDF)">Descarga mi CV según el área (PDF)</h3>
+          <div class="cvs-grid">
+            <a href="cv/CV_Oscar_Gutierrez_General.pdf" download><svg><use href="#i-dl"/></svg><span data-en="Full profile">Perfil integral</span></a>
+            <a href="cv/CV_Oscar_Gutierrez_Redes_NOC.pdf" download><svg><use href="#i-dl"/></svg><span data-en="Networks / NOC">Redes / NOC</span></a>
+            <a href="cv/CV_Oscar_Gutierrez_Soporte_TI.pdf" download><svg><use href="#i-dl"/></svg><span data-en="IT Support">Soporte TI</span></a>
+            <a href="cv/CV_Oscar_Gutierrez_Ciberseguridad.pdf" download><svg><use href="#i-dl"/></svg><span data-en="Cybersecurity">Ciberseguridad</span></a>
+            <a href="cv/CV_Oscar_Gutierrez_Datos_Reportes.pdf" download><svg><use href="#i-dl"/></svg><span data-en="Data &amp; Reporting">Datos y Reportes</span></a>
+          </div>
+        </div>
+      </div>
+      <div class="clist">
+        <a class="citem" href="mailto:oscoscantonio@gmail.com"><div class="ci"><svg><use href="#i-mail"/></svg></div><div><small data-en="Email">Correo</small><b>oscoscantonio@gmail.com</b></div></a>
+        <a class="citem" href="https://wa.me/51914551726" target="_blank" rel="noopener"><div class="ci"><svg><use href="#i-phone"/></svg></div><div><small data-en="Phone / WhatsApp">Teléfono / WhatsApp</small><b>+51 914 551 726</b></div></a>
+        <a class="citem" href="https://www.linkedin.com/in/oscar-gutierrez-rojas-398091379" target="_blank" rel="noopener"><div class="ci"><svg><use href="#i-in"/></svg></div><div><small>LinkedIn</small><b>oscar-gutierrez-rojas</b></div></a>
+        <a class="citem" href="https://github.com/Oscar20024" target="_blank" rel="noopener"><div class="ci"><svg><use href="#i-gh"/></svg></div><div><small>GitHub</small><b>github.com/Oscar20024</b></div></a>
+        <div class="citem"><div class="ci"><svg><use href="#i-pin"/></svg></div><div><small data-en="Location">Ubicación</small><b data-en="Lima (Jesús María) and Ica, Peru">Lima (Jesús María) e Ica, Perú</b></div></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><span>© <span id="yr">2026</span> Oscar Antonio Gutiérrez Rojas</span> · <span data-en="Networks · IT Support · Cybersecurity · Data">Redes · Soporte TI · Ciberseguridad · Datos</span></footer>
+
+<script>
+(function(){
+  var nodes=[].slice.call(document.querySelectorAll('[data-en]'));
+  nodes.forEach(function(n){n.setAttribute('data-es',n.innerHTML);});
+  var titles={es:document.title,en:'Oscar Gutiérrez Rojas | Networks, IT Support & Cybersecurity'};
+  var bES=document.getElementById('btnES'), bEN=document.getElementById('btnEN');
+  function setLang(l){
+    nodes.forEach(function(n){n.innerHTML=n.getAttribute(l==='en'?'data-en':'data-es');});
+    document.documentElement.lang=l; document.title=titles[l];
+    bES.classList.toggle('on',l==='es'); bEN.classList.toggle('on',l==='en');
+    try{localStorage.setItem('lang',l);}catch(e){}
+  }
+  bES.addEventListener('click',function(){setLang('es');});
+  bEN.addEventListener('click',function(){setLang('en');});
+  var saved=null; try{saved=localStorage.getItem('lang');}catch(e){}
+  if(saved==='en') setLang('en');
+
+  var links=[].slice.call(document.querySelectorAll('#menu a'));
+  var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  var last=-2;
+  function onScroll(){
+    var y=window.scrollY+120, cur=-1;
+    secs.forEach(function(s,i){if(s&&s.getBoundingClientRect().top+window.scrollY<=y)cur=i;});
+    if(cur===last)return; last=cur;
+    links.forEach(function(a,i){a.classList.toggle('active',i===cur);});
+    if(cur>=0){var a=links[cur], ul=a.closest('ul'); if(ul.scrollWidth>ul.clientWidth){ul.scrollTo({left:a.offsetLeft-ul.clientWidth/2+a.offsetWidth/2,behavior:'smooth'});}}
+  }
+  window.addEventListener('scroll',onScroll,{passive:true}); onScroll();
+
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var items=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window && !reduce){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.08,rootMargin:'0px 0px -30px 0px'});
+    items.forEach(function(i){io.observe(i);});
+  } else items.forEach(function(i){i.classList.add('in');});
+
+  document.getElementById('yr').textContent=new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
